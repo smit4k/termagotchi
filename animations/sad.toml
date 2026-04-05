@@ -1,0 +1,40 @@
+[metadata]
+name = "Sad"
+author = "termagotchi"
+version = "1.0"
+created = "2026-04-04T00:00:00Z"
+width = 15
+height = 8
+description = "Cat looking sad and neglected"
+
+[animation]
+fps = 3
+loop = true
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( x.x )
+    > ~ <
+   /|   |\
+  (_|   |_)
+'''
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( >.< )
+    > ~ <
+   /|   |\
+  (_|   |_)
+     ~
+'''
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( x.x )
+    > ~ <
+   /|   |\
+  (_|   |_)
+'''

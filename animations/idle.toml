@@ -1,0 +1,48 @@
+[metadata]
+name = "Idle"
+author = "termagotchi"
+version = "1.0"
+created = "2026-04-04T00:00:00Z"
+width = 15
+height = 8
+description = "Cat looking around idly"
+
+[animation]
+fps = 4
+loop = true
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( o.o )
+    > ^ <
+   /|   |\
+  (_|   |_)
+'''
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( O.O )
+    > ^ <
+   /|   |\
+  (_|   |_)
+'''
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( o.o )
+    > ^ <
+   /|   |\
+  (_|   |_)
+'''
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( -.- )
+    > ^ <
+   /|   |\
+  (_|   |_)
+'''

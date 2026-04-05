@@ -1,0 +1,13 @@
+[package]
+name = "termagotchi"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tapf = { path = "tapf" }
+crossterm = "0.28"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde"] }
+ctrlc = "3.4"
+fastrand = "2.1"

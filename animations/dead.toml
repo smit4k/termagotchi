@@ -1,0 +1,22 @@
+[metadata]
+name = "Dead"
+author = "termagotchi"
+version = "1.0"
+created = "2026-04-04T00:00:00Z"
+width = 15
+height = 8
+description = "Pet has passed away"
+
+[animation]
+fps = 1
+loop = false
+
+[[animation.frames]]
+data = '''
+    /\_/\
+   ( X.X )
+    > ~ <
+   /|   |\
+  (_|   |_)
+   R.I.P.
+'''
